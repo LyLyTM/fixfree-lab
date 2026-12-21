@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fixfree-lab"
+version = "0.1.0"
+description = "Exact small-case laboratory for binary fix-free codes and the 2/3 Kraft bound (arXiv:2612.31352v1)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["fixfree_lab"]
